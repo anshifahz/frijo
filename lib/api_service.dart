@@ -20,7 +20,6 @@ class ApiService {
       ),
     );
 
-    // Request/Response Logger for debugging Auth issues
     _dio.interceptors.add(
       LogInterceptor(
         requestHeader: true,
@@ -30,7 +29,7 @@ class ApiService {
       ),
     );
 
-    // Authentication Interceptor: Automatically injects token into headers
+
     _dio.interceptors.add(
       InterceptorsWrapper(
         onRequest: (options, handler) async {
